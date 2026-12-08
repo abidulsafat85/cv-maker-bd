@@ -1,0 +1,27 @@
+{
+  "id": "https://cvmaker-bd.web.app/",
+  "name": "CV Maker — Bangladesh Resume Builder",
+  "short_name": "CV Maker",
+  "description": "Professional client-side resume builder for Bangladesh students and professionals. Create, customize, and download A4 PDFs instantly.",
+  "start_url": "https://cvmaker-bd.web.app/",
+  "scope": "https://cvmaker-bd.web.app/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d9488",
+  "orientation": "any",
+  "categories": ["productivity", "utilities", "business"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
